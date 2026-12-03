@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # NOTE: tags are pinned to digests by Renovate (see renovate.json).
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v4.4.0
+      - uses: actions/setup-python@v5.6.0
         with:
           python-version: "3.12"
       - name: Install
@@ -41,8 +41,8 @@ jobs:
       matrix:
         python: ["3.10", "3.11", "3.13"]   # 3.12 is covered by the quality job
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v4.4.0
+      - uses: actions/setup-python@v5.6.0
         with:
           python-version: ${{ matrix.python }}
       - name: Install

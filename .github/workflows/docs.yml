@@ -31,11 +31,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # NOTE: tags are pinned to digests by Renovate (see renovate.json) on its next run.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
         with:
           fetch-depth: 0   # gh-deploy needs full history to update gh-pages
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5.6.0
         with:
           python-version: "3.12"
 
